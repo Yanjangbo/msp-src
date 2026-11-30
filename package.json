@@ -1,0 +1,40 @@
+{
+  "name": "msp-source",
+  "version": "1.0.0",
+  "description": "MSP source configuration and management",
+  "main": "sp.json",
+  "type": "module",
+  "files": [
+    "sp.json",
+    "scripts/"
+  ],
+  "scripts": {
+    "validate": "node scripts/validate-source.js",
+    "build": "node scripts/build-source.js",
+    "update": "node fetch-latest-source.js",
+    "version:patch": "npm version patch",
+    "version:minor": "npm version minor",
+    "version:major": "npm version major",
+    "prepublishOnly": "npm run validate"
+  },
+  "keywords": [
+    "msp",
+    "source",
+    "plugin",
+    "quickjs"
+  ],
+  "author": "yyjjbz",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yyjjbz/msp-src.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yyjjbz/msp-src/issues"
+  },
+  "homepage": "https://github.com/yyjjbz/msp-src#readme",
+  "devDependencies": {},
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

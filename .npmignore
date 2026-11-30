@@ -1,0 +1,31 @@
+# Development files
+.git
+.gitignore
+.idea
+*.md
+!README.md
+
+# Backups
+*-backup-*.json
+
+# Scripts not needed in distribution
+create-plugin.js
+fetch-latest-source.js
+update-source.sh
+
+# Node modules
+node_modules/
+
+# Tests
+test/
+tests/
+*.test.js
+*.spec.js
+
+# CI/CD
+.github/
+.gitlab-ci.yml
+
+# Editor files
+.vscode/
+.DS_Store
